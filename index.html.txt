@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alcordo</title>
+</head>
+<body>
+    <h1>Welcome to Alcordo.org</h1>
+</body>
+</html>
